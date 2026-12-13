@@ -4,19 +4,11 @@ PRODID:-//portal6//esports-ics//FR
 X-WR-CALNAME:CS2 (eSport)
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-UID:ps-1817180@portal6-esports-ics
-DTSTAMP:20261213T063000Z
-DTSTART:20261213T063000Z
-DTEND:20261213T093000Z
-SUMMARY:G2 vs ONE — PGL Major Singapore 2026 · 3rd place decider
-DESCRIPTION:PGL Major Singapore 2026 · 3rd place decider · Bo3 · Playoffs
-END:VEVENT
-BEGIN:VEVENT
-UID:ps-1817185@portal6-esports-ics
-DTSTAMP:20261213T100000Z
-DTSTART:20261213T100000Z
-DTEND:20261213T150000Z
-SUMMARY:NAVI vs FURIA — PGL Major Singapore 2026 · Grand final
-DESCRIPTION:PGL Major Singapore 2026 · Grand final · Bo5 · Playoffs
+UID:manual-main-20261125@portal6-esports-ics
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261214
+SUMMARY:PGL Major Singapour 2026
+DESCRIPTION:Placeholder (dates annoncées) — le bracket détaillé apparaîtra quand l'organisateur l'aura programmé
 END:VEVENT
 END:VCALENDAR
